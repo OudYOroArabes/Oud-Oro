@@ -811,16 +811,6 @@
     },
     {
         "marca":  "Maison Alhambra",
-        "nombre":  "Perseus",
-        "notas":  "heliotropo, comino y bergamota, almendra, lavanda y jazmín, vainilla, ámbar y sándalo",
-        "inspirado":  "Pegasus Parfums de Marly",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  51500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/af1ba98f-681a-4fc2-b2b3-2e867658930a.webp"
-    },
-    {
-        "marca":  "Maison Alhambra",
         "nombre":  "Perseus Exclusif",
         "notas":  "cardamomo, heliotropo, chile rojo (ají rojo) y bergamota, almendra, lavanda, jazmín y geranio, madera de gaiac, vainilla, sándalo y ámbar gris",
         "inspirado":  "Pegasus Exclusif Parfums de Marly",
@@ -1078,16 +1068,6 @@
         "formato":  "Botella Completa",
         "precio":  40500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/e37dcf45-3c22-48b2-a488-2b35f7019c41.webp"
-    },
-    {
-        "marca":  "Fragrance World",
-        "nombre":  "The One\u0026only Gris For Man",
-        "notas":  "FRAGRANCE WORLD THE ONE\u0026ONLY GRIS FOR MAN",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  40500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/36ec5c5b-0df2-4884-828a-cd2846e0b319.webp"
     },
     {
         "marca":  "French Avenue",
@@ -1350,16 +1330,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/cc0b4451-b489-4fab-a72b-67ae4379bdb8.webp"
     },
     {
-        "marca":  "Lattafa",
-        "nombre":  "Dynasty",
-        "notas":  "bergamota, jengibre, esclarea, frambuesa y nuez moscada, té rooibos y gamuza, cedro, cachemira y Amberwood",
-        "inspirado":  "L Red Tea Vetiver Clive Christian",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  62000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/a88108ce-de14-4a03-9acc-07a9ddad05e9.webp"
-    },
-    {
         "marca":  "Armaf",
         "nombre":  "Art Du’ Parfum",
         "notas":  "haba tonka, pachulí, vainilla y almizcle, lavanda, nuez moscada y jengibre, vetiver, ámbar, sándalo y pachulí",
@@ -1398,16 +1368,6 @@
         "formato":  "Botella Completa",
         "precio":  44500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/a450fd11-6a04-4e88-9ca8-ca96570cf3b1.webp"
-    },
-    {
-        "marca":  "Lattafa",
-        "nombre":  "Sakeena",
-        "notas":  "maracuyá (fruta de la pasión), notas ozónicas y mandarina, frambuesa, rosa, flor de azahar del naranjo y sal de mar, tófe, praliné, vainilla y almizcle",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  56500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1dfabd3c-0dd5-415f-adb8-41eb8e03a164.webp"
     },
     {
         "marca":  "Lattafa",
@@ -1508,26 +1468,6 @@
         "formato":  "Botella Completa",
         "precio":  133500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f989fcba-d488-4bb9-aa83-1fb1b9a3bf3e.webp"
-    },
-    {
-        "marca":  "Armaf",
-        "nombre":  "Club De Nuit Iconic Blue",
-        "notas":  "toronja (pomelo), limón (lima ácida), menta, pimienta rosa y cilantro, jengibre, melón, jazmín y nuez moscada, notas amaderadas, incienso, sándalo, ámbar, cedro, pachulí y ládano",
-        "inspirado":  "Bleu de Chanel",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  108000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f4c963d1-a3db-4365-b922-bd7eebf3d76d.webp"
-    },
-    {
-        "marca":  "Armaf",
-        "nombre":  "Club De Nuit Maleka",
-        "notas":  "lichi, bergamota y pimienta rosa, praliné, sándalo y ambroxan",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  92000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/09fed342-ec4c-474a-9706-df786ef21d93.webp"
     },
     {
         "marca":  "Armaf",
@@ -2528,5 +2468,35 @@
         "formato":  "Botella Completa",
         "precio":  74500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/87402202-187a-4fd3-8184-a6b49382c360.webp"
+    },
+    {
+        "marca":  "Armaf",
+        "nombre":  "Dubai Nights Midnight",
+        "notas":  "lavanda y bergamota, flor de azahar del naranjo y geranio, pachulí y notas amaderadas",
+        "inspirado":  "MYSLF Eau de Parfum Yves Saint Laurent",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  110500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/9a0dfc62-40f1-4cbb-ad41-fc55c0ecfeb5.webp"
+    },
+    {
+        "marca":  "Armaf",
+        "nombre":  "Tag Uomo Rosso",
+        "notas":  "cardamomo, lavanda y Notas aromáticas, notas especiadas y pimienta negra, vainilla, haba tonka, incienso y pachulí",
+        "inspirado":  "Rabanne Invictus Victory Elixir",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  89000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/189feb42-0d91-41ca-a60d-50176ee6e122.webp"
+    },
+    {
+        "marca":  "Maison Alhambra",
+        "nombre":  "Yeah Man Parfum",
+        "notas":  "aldehídos, manzana, jengibre y toronja (pomelo), lavanda, salvia y geranio, haba tonka, Incienso, cedro y pachulí",
+        "inspirado":  "\u0026nbsp; Y Le Parfum Yves Saint Laurent",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  59500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1393d2c5-6e99-4a96-94d2-9c753ba7f247.webp"
     }
 ]
