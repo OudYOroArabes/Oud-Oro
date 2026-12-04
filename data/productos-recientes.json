@@ -30,16 +30,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/9a0dfc62-40f1-4cbb-ad41-fc55c0ecfeb5.webp"
     },
     {
-        "marca":  "Rasasi",
-        "nombre":  "Hawas For Him",
-        "notas":  "manzana, bergamota, limón (lima ácida) y canela, notas acuosas, ciruela, cardamomo y flor de azahar del naranjo, ámbar gris, almizcle, pachulí y trozos de madera a la deriva",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  74500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/87402202-187a-4fd3-8184-a6b49382c360.webp"
-    },
-    {
         "marca":  "Maison Alhambra",
         "nombre":  "Kismet Magic",
         "notas":  "canela, haba tonka y roble, vainilla, praliné y sándalo",
@@ -118,5 +108,15 @@
         "formato":  "Botella Completa",
         "precio":  102500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/30d2b66e-e6c6-48b6-9d24-4d1782d88c5a.webp"
+    },
+    {
+        "marca":  "Rasasi",
+        "nombre":  "Hawas Black",
+        "notas":  "bergamota, piña y toronja (pomelo), pachulí, cedro y jazmín, musgo de roble, notas amaderadas y ámbar",
+        "inspirado":  "Hacivat Nishane*",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  106500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/04e36daf-d573-4bbb-a599-e20bf9f32b49.webp"
     }
 ]

@@ -541,16 +541,6 @@
     },
     {
         "marca":  "Armaf",
-        "nombre":  "Odyssey Homme Black",
-        "notas":  "vainilla y ámbar, notas orientales, especias y iris, vainilla, cuero y jazmín",
-        "inspirado":  "Tom Ford Noir Extreme",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  67500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/a619c038-0ca1-4107-8b41-c41e1caea348.webp"
-    },
-    {
-        "marca":  "Armaf",
         "nombre":  "Odyssey Limoni",
         "notas":  "limón (lima ácida), naranja dulce, bergamota y mandarina, Notas marinas, flor de azahar del naranjo y jengibre, té, almizcle y ámbar",
         "inspirado":  "Creación original",
@@ -721,16 +711,6 @@
     },
     {
         "marca":  "Lattafa",
-        "nombre":  "Badee Honor \u0026 Glory",
-        "notas":  "piña y créme brulée, canela, cúrcuma (azafrán de la India), pimienta negra y benjuí, vainilla, sándalo, cachemira y musgo",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  58000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/857db242-1579-46f6-8a2a-ba066e1f15cf.webp"
-    },
-    {
-        "marca":  "Lattafa",
         "nombre":  "Eternal Oud",
         "notas":  "ciruela y toronja (pomelo), heliotropo y orquídea, ámbar, benjuí, vainilla, ládano, haba tonka y madera de oud",
         "inspirado":  "Grand Soir Maison Francis Kurkdjian",
@@ -758,16 +738,6 @@
         "formato":  "Botella Completa",
         "precio":  46000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/08642c1d-bce8-4a9e-a8c3-bfbb123a4b1b.webp"
-    },
-    {
-        "marca":  "Lattafa",
-        "nombre":  "Taureau De Combat",
-        "notas":  "LATTAFA TAUREAU DE COMBAT",
-        "inspirado":  "CREED CENTAURUS",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  90500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1ebeab51-c713-4b69-adbf-4d4da4d4a7aa.webp"
     },
     {
         "marca":  "Maison Alhambra",
@@ -930,16 +900,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/0e45ea04-8e1d-4707-a1db-6832ff23b8f8.webp"
     },
     {
-        "marca":  "Paris Corner",
-        "nombre":  "Rifaaqat",
-        "notas":  "pimienta negra, elemí y pimienta rosa, incienso de olíbano (franquincienso) y azafrán, vainilla y cedro",
-        "inspirado":  "Babycat Yves Saint Laurent",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  61000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/ae7b4ccb-2367-4bf8-bbb3-33e8968e761d.webp"
-    },
-    {
         "marca":  "Rasasi",
         "nombre":  "Marha Pour Homme",
         "notas":  "frambuesa, azafrán y tomillo, incienso de olíbano (franquincienso) y jazmín, cuero, gamuza, notas amaderadas y ámbar",
@@ -1080,16 +1040,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/4a48dafa-240d-4e48-ad70-1e2037fd1011.webp"
     },
     {
-        "marca":  "Lattafa",
-        "nombre":  "Nebras Elixir",
-        "notas":  "Caramelo de leche y crema batida, caña de azúcar y heliotropo, vainilla, almizcle y ambroxan",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  78500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/5c76c2b7-cea1-49f1-8e18-c7c2acff7b7b.webp"
-    },
-    {
         "marca":  "Rasasi",
         "nombre":  "Hawas Chrome",
         "notas":  "durazno (melocotón), Frutas amarillas y naranja dulce, frutas, Maracuyá, mango y Agua, almizcle, ámbar y vainilla",
@@ -1168,16 +1118,6 @@
         "formato":  "Botella Completa",
         "precio":  66000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/260267a5-777f-4b3c-8a57-141861c799a1.webp"
-    },
-    {
-        "marca":  "Dumont",
-        "nombre":  "Nitro Red",
-        "notas":  "manzana, lavanda y bergamota, sandía, cedro y cálamo aromático, ámbar, sándalo y pachulí",
-        "inspirado":  "Invictus Rabanne",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  90500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/ea4e4a5a-d5cf-435b-962c-c8a98848b3eb.webp"
     },
     {
         "marca":  "Emper",
@@ -1400,16 +1340,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/32cf900c-4b83-4183-b54d-77c7f7a9bea6.webp"
     },
     {
-        "marca":  "Fragrance World",
-        "nombre":  "Classy Chic Girl",
-        "notas":  "almendra, café, bergamota y limón (lima ácida), flor de azahar del naranjo, nardos, jazmín y rosa, haba tonka, canela, vainilla, praliné, cedro, ámbar, cacao, pachulí y almizcle",
-        "inspirado":  "Good Girl Carolina Herrera",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  52500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/df4a4ec7-3a95-4015-bf60-fd64cebd9cc3.webp"
-    },
-    {
         "marca":  "French Avenue",
         "nombre":  "Sh’mallow Fluff",
         "notas":  "fresa, limón (lima ácida), manzana y coco, malvavisco (bombón), flor de azahar del naranjo y jazmín, vainilla, Ambroxan Super, praliné y almizcle",
@@ -1428,16 +1358,6 @@
         "formato":  "Botella Completa",
         "precio":  78500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/5b23c9a5-1996-4f94-982a-f298507e67ef.webp"
-    },
-    {
-        "marca":  "Maison Alhambra",
-        "nombre":  "Sceptre Malachite",
-        "notas":  "Mandarina verde, bergamota y grosellas negras, Notas aromáticas, notas especiadas, lavanda, pimienta rosa y jazmín, ámbar, almizcle, notas amaderadas y vetiver",
-        "inspirado":  "God \u0026nbsp;of Fire Stephane Lucas",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  63500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/d25dbce1-0f01-4131-8e3c-434078010c85.webp"
     },
     {
         "marca":  "Armaf",
@@ -1548,16 +1468,6 @@
         "formato":  "Botella Completa",
         "precio":  54000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/fd9475e8-c5f4-4e95-9de1-64b1c55e0cf5.webp"
-    },
-    {
-        "marca":  "Fragrance World",
-        "nombre":  "Fabulous Life",
-        "notas":  "esclarea y lavanda, almendra amarga, cuero, vainilla y raíz de lirio, maderas blancas, cuero, haba tonka, cachemira y ámbar",
-        "inspirado":  "\u0026nbsp; Fucking Fabulous Tom Ford",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  44500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/5b7c2c48-b978-48ed-bb83-88d084b786c7.webp"
     },
     {
         "marca":  "Fragrance World",
@@ -1758,16 +1668,6 @@
         "formato":  "Botella Completa",
         "precio":  63500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/3f26761c-67ad-443f-a13f-0f2aac8b557b.webp"
-    },
-    {
-        "marca":  "Maison Alhambra",
-        "nombre":  "Coral Blush",
-        "notas":  "durazno (melocotón), hojas verdes y naranja sanguina, coñac y miel",
-        "inspirado":  "Bitter Peach Tom Ford",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  51500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/b5a00a31-7148-4ed6-9e9c-eb697b0f27d8.webp"
     },
     {
         "marca":  "Maison Alhambra",
@@ -2141,16 +2041,6 @@
     },
     {
         "marca":  "Maison Alhambra",
-        "nombre":  "Glacier Bold",
-        "notas":  "MAISON ALHAMBRA GLACIER BOLD",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  55500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f571e015-44b9-47ea-a6cd-22d1f00b9c2c.webp"
-    },
-    {
-        "marca":  "Maison Alhambra",
         "nombre":  "Opulence Leather",
         "notas":  "MAISON ALHAMBRA OPULENCE LEATHER",
         "inspirado":  "Tom Ford Òmbre Leather\u0026nbsp;",
@@ -2368,16 +2258,6 @@
         "formato":  "Botella Completa",
         "precio":  54000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/371a6960-4802-4a30-8b7c-635b06e405f8.webp"
-    },
-    {
-        "marca":  "Rasasi",
-        "nombre":  "Hawas For Him",
-        "notas":  "manzana, bergamota, limón (lima ácida) y canela, notas acuosas, ciruela, cardamomo y flor de azahar del naranjo, ámbar gris, almizcle, pachulí y trozos de madera a la deriva",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  74500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/87402202-187a-4fd3-8184-a6b49382c360.webp"
     },
     {
         "marca":  "Armaf",
