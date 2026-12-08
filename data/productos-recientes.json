@@ -30,16 +30,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/6e1f0946-f9d4-4c5c-8378-0778ba676318.webp"
     },
     {
-        "marca":  "Matin",
-        "nombre":  "Martin Santorini",
-        "notas":  "cítricos y notas ozónicas, fresia y notas florales, almizcle, musgo y ámbar gris",
-        "inspirado":  "Costa Azzurra Tom Ford",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  127000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/3c73eadb-0203-439d-b448-e21a1286abb6.webp"
-    },
-    {
         "marca":  "Maison Asrar",
         "nombre":  "Throne Eclipse",
         "notas":  "cardamomo, manzana y clavo de olor, canela, lavanda y geranio, ámbar, vainilla y cedro",
@@ -118,5 +108,15 @@
         "formato":  "Botella Completa",
         "precio":  47500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/9975a910-0b8b-4ad9-a127-ea610223aeaf.webp"
+    },
+    {
+        "marca":  "Lattafa",
+        "nombre":  "Jouri",
+        "notas":  "pitahaya, cereza y naranja, peonía, frambuesa, frangipani (plumeria, plumaria, atapaima) y nenúfar (lirio de agua), vainilla, pachulí y haba tonka",
+        "inspirado":  "CAROLINA HERRERA LA BOMBA",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  71500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/2c1a099b-bd21-4241-881c-bc8ae3204dbc.webp"
     }
 ]
