@@ -490,16 +490,6 @@
         "imagen":  "https://armaf.com/cdn/shop/files/checkmate-queen_100d85a0-5e64-4f23-b988-6b591e374fa4.png?v=1771606328\u0026width=2048"
     },
     {
-        "marca":  "Al Haramain",
-        "nombre":  "Amber Oud Gold",
-        "notas":  "bergamota y notas verdes, notas dulces, melón, piña y ámbar, almizcle, vainilla y notas amaderadas",
-        "inspirado":  "Xerjoff Erba Pura",
-        "tamano":  "120ml",
-        "formato":  "Botella Completa",
-        "precio":  132500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/402eae25-83d1-4c4c-83a7-34b23ba52c5b.webp"
-    },
-    {
         "marca":  "Anfar",
         "nombre":  "Artisan Blu Extrait De Parfum",
         "notas":  "cidra, bergamota de Calabria y naranja siciliana, neroli de Túnez, jengibre nigeriano y canela de Ceylan, té negro de China, madera de gaiac, incienso de olíbano (franquincienso) y ambroxan",
@@ -508,16 +498,6 @@
         "formato":  "Botella Completa",
         "precio":  88000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1da277f4-eb67-407f-8f57-666f0f5a36e7.webp"
-    },
-    {
-        "marca":  "Anfar",
-        "nombre":  "Midnight Homme Intnese Extrait De Parfum",
-        "notas":  "toronja (pomelo), cardamomo, canela y nuez moscada, lavanda, hoja de laurel y jazmín, sándalo, ámbar, pachulí y vetiver",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  90500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f0e9c416-5112-41c7-b33a-1873df9a7809.webp"
     },
     {
         "marca":  "Armaf",
@@ -1130,16 +1110,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/c9f5e1a1-d85d-4ce3-a16b-8870bf4c015d.webp"
     },
     {
-        "marca":  "Asten",
-        "nombre":  "Genius Man",
-        "notas":  "ASTEN GENIUS MAN",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  42000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/201adef0-ae17-490c-b8c0-ace315c5f2c3.webp"
-    },
-    {
         "marca":  "French Avenue",
         "nombre":  "Aromatix Magnetic Extrait De Parfum",
         "notas":  "lavanda, bergamota y pimienta rosa, flor de azahar del naranjo, iris, almizcle, neroli y romero, cedro, ámbar, sándalo, vainilla, mirra y musgo de roble",
@@ -1498,16 +1468,6 @@
         "formato":  "Botella Completa",
         "precio":  104000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/a60383ec-82f3-4e53-96f9-0fd1cce98e14.webp"
-    },
-    {
-        "marca":  "Armaf",
-        "nombre":  "Club De Nuit Impériale",
-        "notas":  "lichi, bergamota y nuez moscada, rosa turca, vainilla, almizcle y peonía, vainilla, incienso, cachemira y cedro",
-        "inspirado":  "Delina Exclusif Parfums de Marly",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  92000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/e37c8cd5-80e3-453c-b7ba-018cfa27c480.webp"
     },
     {
         "marca":  "Armaf",
@@ -2130,16 +2090,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/189feb42-0d91-41ca-a60d-50176ee6e122.webp"
     },
     {
-        "marca":  "Maison Alhambra",
-        "nombre":  "Yeah Man Parfum",
-        "notas":  "aldehídos, manzana, jengibre y toronja (pomelo), lavanda, salvia y geranio, haba tonka, Incienso, cedro y pachulí",
-        "inspirado":  "\u0026nbsp; Y Le Parfum Yves Saint Laurent",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  59500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1393d2c5-6e99-4a96-94d2-9c753ba7f247.webp"
-    },
-    {
         "marca":  "Al Wataniah",
         "nombre":  "Attar Al Wesal",
         "notas":  "lavanda, pera, menta, limón (lima ácida) y bergamota, canela, esclarea y comino, vaina de vainilla negra, ámbar, cedro y pachulí",
@@ -2401,16 +2351,6 @@
     },
     {
         "marca":  "Maison Alhambra",
-        "nombre":  "Jorge Di Profumo Deep Blue",
-        "notas":  "MAISON ALHAMBRA JORGE DI PROFUMO DEEP BLUE",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  59500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/3ed8ce66-e45c-48ca-b513-c59f3cc098ac.webp"
-    },
-    {
-        "marca":  "Maison Alhambra",
         "nombre":  "Kismet Lunar Magic",
         "notas":  "notas amaderadas y coñac, roble, canela y haba tonka, sándalo, vainilla y praliné",
         "inspirado":  "Blue Moon Ginger Dash By Kilian",
@@ -2438,16 +2378,6 @@
         "formato":  "Botella Completa",
         "precio":  58000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/2a5fa23f-58e1-4846-9f95-3a76b97d16ed.webp"
-    },
-    {
-        "marca":  "Maison Alhambra",
-        "nombre":  "The Trail",
-        "notas":  "MAISON ALHAMBRA THE TRAIL",
-        "inspirado":  "A Midnight Stroll Gucci",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  52500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/6c5a709b-7aa5-4189-b1c5-9c4985fa1b59.webp"
     },
     {
         "marca":  "Maison Alhambra",
