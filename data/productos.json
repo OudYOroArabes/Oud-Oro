@@ -840,16 +840,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/4bacd549-05d1-48ce-9a14-1e3bfae4ddee.webp"
     },
     {
-        "marca":  "Paris Corner",
-        "nombre":  "Pendora Black Extremo",
-        "notas":  "PARIS CORNER PENDORA BLACK EXTREMO",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  50000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/0e45ea04-8e1d-4707-a1db-6832ff23b8f8.webp"
-    },
-    {
         "marca":  "Rasasi",
         "nombre":  "Marha Pour Homme",
         "notas":  "frambuesa, azafrán y tomillo, incienso de olíbano (franquincienso) y jazmín, cuero, gamuza, notas amaderadas y ámbar",
@@ -1098,16 +1088,6 @@
         "formato":  "Botella Completa",
         "precio":  88000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/27c96e6a-8689-4296-9648-818b9399f4e2.webp"
-    },
-    {
-        "marca":  "Armaf",
-        "nombre":  "Shk I By Saoud Alkaabi",
-        "notas":  "vetiver, pimienta rosa y madera de cachemira, cedro, almizcle blanco y ámbar",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  96000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/c9f5e1a1-d85d-4ce3-a16b-8870bf4c015d.webp"
     },
     {
         "marca":  "French Avenue",
@@ -1390,16 +1370,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1193160c-4b86-4eba-b4c7-0567d8be57d4.webp"
     },
     {
-        "marca":  "Lattafa",
-        "nombre":  "Hayaati Gold Elixir",
-        "notas":  "bergamota, toronja (pomelo) y casis (grosellero negro), cuero, durazno (melocotón) y azafrán, vainilla, ámbar, almizcle y vetiver",
-        "inspirado":  "Armani Code Profumo",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  42000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/af175d70-2c55-41ff-b89f-7e9cb953c0f0.webp"
-    },
-    {
         "marca":  "Maison Alhambra",
         "nombre":  "Incense Ebony",
         "notas":  "incienso, palo santo, pimienta negra y hojas de violeta, Aceite de cade, cuero, ládano, papiro de Egipto y rosa, resinas, ébano y madera de gaiac",
@@ -1428,16 +1398,6 @@
         "formato":  "Botella Completa",
         "precio":  48500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/defa3a31-a1af-41a3-8f40-d25ed685e976.webp"
-    },
-    {
-        "marca":  "Paris Corner",
-        "nombre":  "Pendora Megaron",
-        "notas":  "PARIS CORNER PENDORA MEGARON",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  52500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/b9d4867f-b73a-4b52-a125-857b4ac0e604.webp"
     },
     {
         "marca":  "Paris Corner",
@@ -2586,7 +2546,7 @@
         "inspirado":  "Creación original",
         "tamano":  "100ml",
         "formato":  "Botella Completa",
-        "precio":  127000,
+        "precio":  128500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f1811fea-adab-4e51-8313-7089c2fe8f38.webp"
     },
     {
@@ -2706,7 +2666,7 @@
         "inspirado":  "Dolce \u0026amp; Gabanna Ligth Blue Forever",
         "tamano":  "100ml",
         "formato":  "Botella Completa",
-        "precio":  50000,
+        "precio":  52500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f2bbb2bc-6741-472e-85e2-514026ed71ab.webp"
     },
     {
@@ -2778,5 +2738,35 @@
         "formato":  "Botella Completa",
         "precio":  105500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/9b41fb4d-e969-4cd1-ad03-e40973032b65.webp"
+    },
+    {
+        "marca":  "Gulf Orchid",
+        "nombre":  "El Capitán Elixir",
+        "notas":  "lavanda, bergamota y menta, benjuí, ámbar y canela, haba tonka, vainilla y almizcle",
+        "inspirado":  "JEAN PAUL GAULTIER LE MALE ELIXIR",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  61000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1626dd0b-8a15-4970-8d80-17ca787d9b4f.webp"
+    },
+    {
+        "marca":  "Maison Alhambra",
+        "nombre":  "Tonic Ice",
+        "notas":  "Notas marinas, notas ozónicas, bergamota y mandarina, lirio de los valles (muguete), lavanda y ámbar, almizcle, pachulí y musgo de roble",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  47500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/d8210034-ff8c-42f4-ad4c-bc53d91692e8.webp"
+    },
+    {
+        "marca":  "Maison Alhambra",
+        "nombre":  "Tonic Malt",
+        "notas":  "lavanda, cardamomo y menta, flor de azahar del naranjo, esclarea y romero, cacao, haba tonka y benjuí",
+        "inspirado":  "Le Male Elixir Jean Paul Gaultier",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  47500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/b5193c41-2bbf-420c-9347-d95b1952f1ac.webp"
     }
 ]

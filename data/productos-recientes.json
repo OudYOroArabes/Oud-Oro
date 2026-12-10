@@ -1,5 +1,35 @@
 [
     {
+        "marca":  "Maison Alhambra",
+        "nombre":  "Tonic Malt",
+        "notas":  "lavanda, cardamomo y menta, flor de azahar del naranjo, esclarea y romero, cacao, haba tonka y benjuí",
+        "inspirado":  "Le Male Elixir Jean Paul Gaultier",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  47500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/b5193c41-2bbf-420c-9347-d95b1952f1ac.webp"
+    },
+    {
+        "marca":  "Maison Alhambra",
+        "nombre":  "Tonic Ice",
+        "notas":  "Notas marinas, notas ozónicas, bergamota y mandarina, lirio de los valles (muguete), lavanda y ámbar, almizcle, pachulí y musgo de roble",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  47500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/d8210034-ff8c-42f4-ad4c-bc53d91692e8.webp"
+    },
+    {
+        "marca":  "Gulf Orchid",
+        "nombre":  "El Capitán Elixir",
+        "notas":  "lavanda, bergamota y menta, benjuí, ámbar y canela, haba tonka, vainilla y almizcle",
+        "inspirado":  "JEAN PAUL GAULTIER LE MALE ELIXIR",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  61000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1626dd0b-8a15-4970-8d80-17ca787d9b4f.webp"
+    },
+    {
         "marca":  "Riiffs",
         "nombre":  "Freeze In Flames",
         "notas":  "Menta verde, frambuesa, manzana roja, bergamota de Calabria y maracuyá (fruta de la pasión), Menta verde, té, lavanda y salvia, almizcle y cedro",
@@ -76,7 +106,7 @@
         "inspirado":  "Dolce \u0026amp; Gabanna Ligth Blue Forever",
         "tamano":  "100ml",
         "formato":  "Botella Completa",
-        "precio":  50000,
+        "precio":  52500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f2bbb2bc-6741-472e-85e2-514026ed71ab.webp"
     },
     {
@@ -88,35 +118,5 @@
         "formato":  "Botella Completa",
         "precio":  50000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/11f9022c-2cae-44ab-b837-b8ab95e3258e.webp"
-    },
-    {
-        "marca":  "Maison Alhambra",
-        "nombre":  "Alive Now",
-        "notas":  "frambuesa, lichi y hojas de violeta, rosa, peonía y jazmín, vainilla y almizcle",
-        "inspirado":  "Angel Nova Mugler",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  62000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/75918eb0-f6b4-455b-9fff-60aa5fd6b76b.webp"
-    },
-    {
-        "marca":  "Lattafa",
-        "nombre":  "Sheikh Supreme",
-        "notas":  "canela, rosa y azafrán, caramelo y pachulí, vainilla, ambroxan, notas amaderadas y ámbar",
-        "inspirado":  "Scandal- Jean Paul Gaultier",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  47500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/9975a910-0b8b-4ad9-a127-ea610223aeaf.webp"
-    },
-    {
-        "marca":  "Lattafa",
-        "nombre":  "Jouri",
-        "notas":  "pitahaya, cereza y naranja, peonía, frambuesa, frangipani (plumeria, plumaria, atapaima) y nenúfar (lirio de agua), vainilla, pachulí y haba tonka",
-        "inspirado":  "CAROLINA HERRERA LA BOMBA",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  71500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/2c1a099b-bd21-4241-881c-bc8ae3204dbc.webp"
     }
 ]
