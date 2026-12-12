@@ -866,7 +866,7 @@
         "inspirado":  "Le Male Elixir Jean Paul Gaultier",
         "tamano":  "100ml",
         "formato":  "Botella Completa",
-        "precio":  80500,
+        "precio":  79500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/61b85f29-170b-4816-8775-ada738c9b8a7.webp"
     },
     {
@@ -2520,16 +2520,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/c539470b-f841-4564-8b36-d32eb2b415eb.webp"
     },
     {
-        "marca":  "Anfar",
-        "nombre":  "Summer In Dubai Extrait De Parfum",
-        "notas":  "notas marinas, toronja (pomelo), piña y bergamota, jengibre y cardamomo, ámbar, ambroxan, pachulí, almizcle y haba tonka",
-        "inspirado":  "Acqua di Giò Profumo Giorgio Armani",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  82500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/ea81da57-53d4-45ea-9d06-042007ce55eb.webp"
-    },
-    {
         "marca":  "Armaf",
         "nombre":  "Club De Nuit Maleka",
         "notas":  "lichi, bergamota y pimienta rosa, praliné, sándalo y ambroxan",
@@ -2768,5 +2758,155 @@
         "formato":  "Botella Completa",
         "precio":  47500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/b5193c41-2bbf-420c-9347-d95b1952f1ac.webp"
+    },
+    {
+        "marca":  "Ahmed",
+        "nombre":  "Al Maghribi Kaaf Extrait De Parfum",
+        "notas":  "lavanda, sandía, naranja siciliana y Frutas rojas, lirio de los valles (muguete), jazmín y flor de loto, almizcle blanco, ambroxan y sándalo",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  112000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1de96b08-0347-4f13-9a5e-27f0d9930a8e.webp"
+    },
+    {
+        "marca":  "Al Haramain",
+        "nombre":  "Amber Oud Gold",
+        "notas":  "bergamota y notas verdes, notas dulces, melón, piña y ámbar, almizcle, vainilla y notas amaderadas",
+        "inspirado":  "Xerjoff Erba Pura",
+        "tamano":  "120ml",
+        "formato":  "Botella Completa",
+        "precio":  135000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/402eae25-83d1-4c4c-83a7-34b23ba52c5b.webp"
+    },
+    {
+        "marca":  "Anfar",
+        "nombre":  "Midnigth Frost Tangerine Extrait De Parfum",
+        "notas":  "naranja tangerina, mandarina, bergamota de Sicilia, manzana y azafrán, Hielo, flor de azahar del naranjo, ciruela, cardamomo y azafrán, trozos de madera a la deriva, almizcle, ámbar y musgo",
+        "inspirado":  "Rabanne Invictus Aqua\u0026#47; Similar a Rasasi Hawas Ice",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  95000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/69009c19-25f3-48d2-9845-7f9a9258d0b6.webp"
+    },
+    {
+        "marca":  "Anfar",
+        "nombre":  "The Jewel Of Ocean Extrait De Parfum",
+        "notas":  "aldehídos, menta, jengibre, bergamota y limón (lima ácida), hojas de violeta, piña, geranio, manzana y salvia, incienso, almizcle, ámbar gris, vetiver y cedro",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  82500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f8556350-cc03-4168-92b1-3567614b543a.webp"
+    },
+    {
+        "marca":  "Armaf",
+        "nombre":  "Club De Nuit Iconic Blue",
+        "notas":  "toronja (pomelo), limón (lima ácida), menta, pimienta rosa y cilantro, jengibre, melón, jazmín y nuez moscada, notas amaderadas, incienso, sándalo, ámbar, cedro, pachulí y ládano",
+        "inspirado":  "Bleu de Chanel",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  109500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f4c963d1-a3db-4365-b922-bd7eebf3d76d.webp"
+    },
+    {
+        "marca":  "Armaf",
+        "nombre":  "Club De Nuit Élite",
+        "notas":  "pimienta de Sichuan, té verde, bergamota, manzana y pimienta rosa, rosa de mayo, grosellas negras, Notas aromáticas, geranio y Notas terrosas, vetiver, almizcle, cedro, ámbar y cachemira",
+        "inspirado":  "Wild Vetiver Creed",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  119000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/2187d4aa-e8a1-459b-baf2-27ab658ef649.webp"
+    },
+    {
+        "marca":  "Armaf",
+        "nombre":  "Odyssey Mandarin Sky",
+        "notas":  "mandarina, naranja, azafrán y salvia, caramelo, haba tonka y cempasúchil (tagete, clavelón), ambroxan, cedro y vetiver",
+        "inspirado":  "Jean Paul Gaultier Scandal",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  75500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/3e6cc9c8-8b7e-4ffe-8d51-a92f0bcf4c00.webp"
+    },
+    {
+        "marca":  "Fragrance World",
+        "nombre":  "D’hommes Intense",
+        "notas":  "iris, almizcle ambreta y pera, cedro de Virginia y vetiver",
+        "inspirado":  "Dior Homme Intense 2011 Dior",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  50000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/171dbe43-10ce-4325-a145-2a07789ac14f.webp"
+    },
+    {
+        "marca":  "Fragrance World",
+        "nombre":  "Invicto Intense",
+        "notas":  "flor de azahar del naranjo y pimienta negra, whisky y hoja de laurel, ámbar, sal y ámbar gris",
+        "inspirado":  "Invictus Intense Rabanne",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  47500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/e22bc170-89e4-483d-8a98-e7772cad89c7.webp"
+    },
+    {
+        "marca":  "French Avenue",
+        "nombre":  "Liquid Brun Limited Edition",
+        "notas":  "cardamomo, lavanda y cítricos, flor de azahar del naranjo, madera de gaiac y rosa, vainilla, ámbar, haba tonka y musgo de roble",
+        "inspirado":  "Creación original",
+        "tamano":  "150ml",
+        "formato":  "Botella Completa",
+        "precio":  147000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f6923b76-2f08-48a2-959b-eccd4c968c55.webp"
+    },
+    {
+        "marca":  "Lattafa",
+        "nombre":  "Badee Honor \u0026 Glory",
+        "notas":  "piña y créme brulée, canela, cúrcuma (azafrán de la India), pimienta negra y benjuí, vainilla, sándalo, cachemira y musgo",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  69000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/857db242-1579-46f6-8a2a-ba066e1f15cf.webp"
+    },
+    {
+        "marca":  "Lattafa",
+        "nombre":  "Confidential Prívate Gold",
+        "notas":  "durazno (melocotón), pera, maracuyá (fruta de la pasión), frambuesa y casis (grosellero negro), almizcle, vainilla, sándalo, pachulí y heliotropo",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  50000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/748ee825-3e41-48a8-8e2e-e0637202b082.webp"
+    },
+    {
+        "marca":  "Lattafa",
+        "nombre":  "Mashrabya",
+        "notas":  "Acorde de shisha de manzana y pimienta rosa, tabaco, canela y dátiles, Humo de oud, caramelo, vainilla y pachulí",
+        "inspirado":  "Smoking Hot By Kilian",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  63500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/aac82913-e9cd-40ce-9277-2c04674c086f.webp"
+    },
+    {
+        "marca":  "Lattafa",
+        "nombre":  "Nebras",
+        "notas":  "bayas rojas y mandarina, vainilla, cacao y rosa, azúcar, haba tonka, ámbar y almizcle",
+        "inspirado":  "Eilish Billie Eilish",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  89000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/34309ab3-b864-4dd5-82e4-ddc841cb3712.webp"
+    },
+    {
+        "marca":  "Rayhaan",
+        "nombre":  "Lion",
+        "notas":  "lavanda, pera, menta y bergamota, canela, esclarea y comino, vainilla, ámbar, cedro y pachulí",
+        "inspirado":  "Ultra Male Jean Paul Gaultier",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  69000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/32cf900c-4b83-4183-b54d-77c7f7a9bea6.webp"
     }
 ]
