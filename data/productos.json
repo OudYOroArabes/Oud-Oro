@@ -690,16 +690,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/95a2ea17-fa6f-4dd1-b144-6c80e46ffebd.webp"
     },
     {
-        "marca":  "Lattafa",
-        "nombre":  "Suqraat",
-        "notas":  "bergamota y jengibre, lavanda y hojas de violeta, almizcle, sándalo y ámbar",
-        "inspirado":  "Acqua di Giò Profumo Giorgio Armani",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  46000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/08642c1d-bce8-4a9e-a8c3-bfbb123a4b1b.webp"
-    },
-    {
         "marca":  "Maison Alhambra",
         "nombre":  "B.a.d Homme",
         "notas":  "limón (lima ácida), pimienta blanca y pimienta rosa, cedro y salvia, cacao y haba tonka",
@@ -1440,16 +1430,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/dae2cc2a-0eae-4639-9fd1-8bb7afdef640.webp"
     },
     {
-        "marca":  "Lattafa",
-        "nombre":  "Yara Rosa",
-        "notas":  "orquídea, heliotropo y naranja tangerina, Acuerdo goloso y frutas tropicales, vainilla, almizcle y sándalo",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  75500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/a17aaa1a-bfe6-4516-af62-0a609adedf91.webp"
-    },
-    {
         "marca":  "Maison Alhambra",
         "nombre":  "Between Us Pour Femme",
         "notas":  "MAISON ALHAMBRA BETWEEN US POUR FEMME",
@@ -1648,16 +1628,6 @@
         "formato":  "Botella Completa",
         "precio":  61000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/85d206b2-4e6b-4cf5-8e5d-0daae7712c72.webp"
-    },
-    {
-        "marca":  "Fragrance World",
-        "nombre":  "Solo Black",
-        "notas":  "mango y salvia, hediona y Plata, sándalo, haba tonka, pachulí y Timberol",
-        "inspirado":  "Polo Black Ralph Lauren",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  39000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/67af5237-ce5e-4f18-9689-9e028a71c2b7.webp"
     },
     {
         "marca":  "French Avenue",
@@ -2878,5 +2848,15 @@
         "formato":  "Botella Completa",
         "precio":  69000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/32cf900c-4b83-4183-b54d-77c7f7a9bea6.webp"
+    },
+    {
+        "marca":  "Anfar",
+        "nombre":  "Midnight Homme Intnese Extrait De Parfum",
+        "notas":  "toronja (pomelo), cardamomo, canela y nuez moscada, lavanda, hoja de laurel y jazmín, sándalo, ámbar, pachulí y vetiver",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  90500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f0e9c416-5112-41c7-b33a-1873df9a7809.webp"
     }
 ]
