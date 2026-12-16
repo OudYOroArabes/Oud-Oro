@@ -1050,16 +1050,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/34b050fe-652d-432c-913d-458f5d63c99f.webp"
     },
     {
-        "marca":  "Rasasi",
-        "nombre":  "Hawas Verde",
-        "notas":  "RASASI HAWAS VERDE",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  115000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/84521f32-0402-40a1-9d70-6c5da00f9325.webp"
-    },
-    {
         "marca":  "Rayhaan",
         "nombre":  "Wolf",
         "notas":  "RAYHAAN WOLF",
@@ -1596,7 +1586,7 @@
         "inspirado":  "Creación original",
         "tamano":  "100ml",
         "formato":  "Botella Completa",
-        "precio":  120000,
+        "precio":  119000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/64896f19-c9a5-46a8-a45f-6d8ffe9bfc67.webp"
     },
     {
@@ -2858,5 +2848,15 @@
         "formato":  "Botella Completa",
         "precio":  90500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f0e9c416-5112-41c7-b33a-1873df9a7809.webp"
+    },
+    {
+        "marca":  "Maison Alhambra",
+        "nombre":  "Yeah Man Parfum",
+        "notas":  "aldehídos, manzana, jengibre y toronja (pomelo), lavanda, salvia y geranio, haba tonka, Incienso, cedro y pachulí",
+        "inspirado":  "\u0026nbsp; Y Le Parfum Yves Saint Laurent",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  59500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1393d2c5-6e99-4a96-94d2-9c753ba7f247.webp"
     }
 ]
