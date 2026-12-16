@@ -2026,7 +2026,7 @@
         "inspirado":  "Dior Homme Intense 2011 Dior",
         "tamano":  "100ml",
         "formato":  "Botella Completa",
-        "precio":  58500,
+        "precio":  61000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1a73e9a5-298b-40a8-9232-7dce8c4922f0.webp"
     },
     {
@@ -2858,5 +2858,85 @@
         "formato":  "Botella Completa",
         "precio":  59500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/1393d2c5-6e99-4a96-94d2-9c753ba7f247.webp"
+    },
+    {
+        "marca":  "Afnan",
+        "nombre":  "Modest Une Pour Homme",
+        "notas":  "pimienta, lavanda, menta y nuez moscada, cítricos, ámbar y eucalipto, almizcle, vetiver y cedro",
+        "inspirado":  "Sauvage Dior +Luna Rossa Carbon Eau de Toilette Prada",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  81000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/445731fd-c78a-4a59-b9a2-7050c50f71f4.webp"
+    },
+    {
+        "marca":  "Arabiyat",
+        "nombre":  "Prestige Marwa Extrait De Parfum",
+        "notas":  "jengibre, bergamota y petit grain, incienso, notas florales y té, ambroxan, almizcle y madera de gaiac",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  159500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/6345d57c-7832-4b8f-be6e-eba84484f72a.webp"
+    },
+    {
+        "marca":  "Armaf",
+        "nombre":  "Club De Nuit Intenso Fuego",
+        "notas":  "Piña chamuscada, Destello de pomelo, grosellas negras, mandarina, Terebinto, bergamota, pimienta rosa y ciruela, Flores solares, lavanda y geranio, cedro, Ambrettolide, almizcle blanco, vainilla, haba tonka, miel y pachulí",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  160500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/7c44efc7-f394-4272-ae25-e164056fc84b.webp"
+    },
+    {
+        "marca":  "Fragrance World",
+        "nombre":  "Fabulous Life",
+        "notas":  "esclarea y lavanda, almendra amarga, cuero, vainilla y raíz de lirio, maderas blancas, cuero, haba tonka, cachemira y ámbar",
+        "inspirado":  "\u0026nbsp; Fucking Fabulous Tom Ford",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  44500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/5b7c2c48-b978-48ed-bb83-88d084b786c7.webp"
+    },
+    {
+        "marca":  "Fragrance World",
+        "nombre":  "Picky Rose",
+        "notas":  "FRAGRANCE WORLD PICKY ROSE",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  46000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/9dec59f1-805b-4209-b202-9b463de2c44a.webp"
+    },
+    {
+        "marca":  "Lattafa",
+        "nombre":  "Asad Black",
+        "notas":  "piña y toronja (pomelo), higo y lavanda, vainilla, haba tonka y pachulí",
+        "inspirado":  "Dior Souvage Elixir",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  79500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/2c99a084-745b-4379-9d47-3b1827379714.webp"
+    },
+    {
+        "marca":  "Lattafa",
+        "nombre":  "Tharwah Silver",
+        "notas":  "menta y bergamota, esclarea y lavanda, vetiver, almizcle y cedro",
+        "inspirado":  "Ralph\u0026#39;s Club Parfum Ralph Lauren",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  93000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/2165b361-127d-4a63-95d3-dc4c5336f6e2.webp"
+    },
+    {
+        "marca":  "Rasasi",
+        "nombre":  "Hawas Diva",
+        "notas":  "Frutas rojas, ruibarbo y lichi, rosa, Incienso y cedro, vainilla, almizcle y ámbar gris",
+        "inspirado":  "Valentino Donna Born In Roma Intense",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  104000,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f7307b03-58ed-40d4-bbed-407cf675f926.webp"
     }
 ]
