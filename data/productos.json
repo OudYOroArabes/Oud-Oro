@@ -1451,16 +1451,6 @@
     },
     {
         "marca":  "Maison Alhambra",
-        "nombre":  "Jorge Di Profumo Aqua",
-        "notas":  "lima (limón verde), limón (lima ácida), neroli, mandarina, naranja, bergamota y jazmín, Notas marinas, calone, fresia, reseda, romero, ciclamen (violeta persa), cilantro, jazmín, jacinto, violeta, nuez moscada, durazno (melocotón) y rosa, almizcle blanco, cedro, musgo de roble, pachulí y ámbar",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  58000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/b01f4500-8624-416f-a9c5-c9d884bccf96.webp"
-    },
-    {
-        "marca":  "Maison Alhambra",
         "nombre":  "Moondrift Blue Intnese",
         "notas":  "MAISON ALHAMBRA MOONDRIFT BLUE INTNESE",
         "inspirado":  "Creación original",
@@ -1518,16 +1508,6 @@
         "formato":  "Botella Completa",
         "precio":  93000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/dcdfaca5-3a5c-47f1-8da7-1fb767de24e2.webp"
-    },
-    {
-        "marca":  "Rasasi",
-        "nombre":  "Hawas Majestic",
-        "notas":  "azafrán, cítricos, jazmín y hojas verdes, Notas minerales, ámbar gris, Amberwood y Madera seca, musgo de roble, almizcle, cedro y abeto",
-        "inspirado":  "Baccarat Rouge 540 Maison Francis Kurkdjian",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  108000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/4b604e9d-7c2e-447e-8737-82aee9a2086d.webp"
     },
     {
         "marca":  "Rasasi",
@@ -1648,16 +1628,6 @@
         "formato":  "Botella Completa",
         "precio":  48500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/d7330015-5a62-4dcd-876a-d08b255e6302.webp"
-    },
-    {
-        "marca":  "Maison Alhambra",
-        "nombre":  "Philos Pura",
-        "notas":  "naranja, bergamota y limón (lima ácida), vainilla de Madagascar, almizcle blanco y ámbar",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  54000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/9f4fdb11-10d4-4558-97b3-2b9179ea735b.webp"
     },
     {
         "marca":  "Dumont",
@@ -1948,16 +1918,6 @@
         "formato":  "Botella Completa",
         "precio":  98500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/8f9ad77c-f308-402c-b700-d79b99d320c6.webp"
-    },
-    {
-        "marca":  "Lattafa",
-        "nombre":  "Al Qiam Gold",
-        "notas":  "frambuesa y azafrán, cuero y pachulí, madera de oud, ámbar, madera de gaiac, benjuí y vetiver",
-        "inspirado":  "Ombre Nomade Louis Vuitton",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  74500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/4304fa39-4c46-4cf6-a684-9ec93afe494d.webp"
     },
     {
         "marca":  "Lattafa",
@@ -2291,16 +2251,6 @@
     },
     {
         "marca":  "Maison Alhambra",
-        "nombre":  "Victorioso Myth",
-        "notas":  "sal, Notas marinas y toronja (pomelo), hoja de laurel, geranio y especias, ámbar y madera de gaiac",
-        "inspirado":  "Paco Rabanne Invictus Legend",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  55500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/5280d16a-c721-48e4-86bd-6cc7b6cf8876.webp"
-    },
-    {
-        "marca":  "Maison Alhambra",
         "nombre":  "Winsome L’exclusif",
         "notas":  "MAISON ALHAMBRA WINSOME L’EXCLUSIF",
         "inspirado":  "Creación original",
@@ -2368,16 +2318,6 @@
         "formato":  "Botella Completa",
         "precio":  54000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/78474720-3776-4e4a-bfbb-712ff5a82f4e.webp"
-    },
-    {
-        "marca":  "Rasasi",
-        "nombre":  "Hawas For Him",
-        "notas":  "manzana, bergamota, limón (lima ácida) y canela, notas acuosas, ciruela, cardamomo y flor de azahar del naranjo, ámbar gris, almizcle, pachulí y trozos de madera a la deriva",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  74500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/87402202-187a-4fd3-8184-a6b49382c360.webp"
     },
     {
         "marca":  "Rasasi",
@@ -2902,8 +2842,8 @@
     {
         "marca":  "Fragrance World",
         "nombre":  "Picky Rose",
-        "notas":  "FRAGRANCE WORLD PICKY ROSE",
-        "inspirado":  "Creación original",
+        "notas":  "cúrcuma (azafrán de la India) y pimienta de Sichuan, rosa de Bulgaria (rosa Damascena de Bulgaria), rosa turca y rosa de mayo, pachulí y haba tonka",
+        "inspirado":  "Rose Prick Tom Ford",
         "tamano":  "100ml",
         "formato":  "Botella Completa",
         "precio":  46000,
