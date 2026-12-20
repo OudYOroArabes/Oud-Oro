@@ -851,16 +851,6 @@
     },
     {
         "marca":  "Rayhaan",
-        "nombre":  "Italia",
-        "notas":  "lavanda, limón (lima ácida) y bergamota, miel, canela, cachemira y jazmín, hojas de tabaco, vainilla y haba tonka",
-        "inspirado":  "Xerjoff Naxos",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  124000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/64a3f821-9920-4cd9-a609-d6362eab176a.webp"
-    },
-    {
-        "marca":  "Rayhaan",
         "nombre":  "Obsidian",
         "notas":  "iris y cítricos, sándalo, almizcle ambreta, cedro y madera de oud",
         "inspirado":  "Dior Homme Parfum 2025 Dior",
@@ -918,16 +908,6 @@
         "formato":  "Botella Completa",
         "precio":  97000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/b7a4b874-0585-4b12-8fb6-b32517c918e9.webp"
-    },
-    {
-        "marca":  "Rasasi",
-        "nombre":  "Hawas Chrome",
-        "notas":  "durazno (melocotón), Frutas amarillas y naranja dulce, frutas, Maracuyá, mango y Agua, almizcle, ámbar y vainilla",
-        "inspirado":  "XERJOFF ERBA GOLD",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  120000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f3b682e6-99cb-4537-bea9-4b214f82b097.webp"
     },
     {
         "marca":  "Rayhaan",
@@ -1378,16 +1358,6 @@
         "formato":  "Botella Completa",
         "precio":  104000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/a60383ec-82f3-4e53-96f9-0fd1cce98e14.webp"
-    },
-    {
-        "marca":  "Armaf",
-        "nombre":  "Club De Nuit Woman",
-        "notas":  "naranja, bergamota, toronja (pomelo) y durazno (melocotón), rosa, jazmín, lichi y geranio, pachulí, almizcle, vainilla y vetiver",
-        "inspirado":  "Chanel Coco Madmoiselle\u0026nbsp;",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  88000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/9666036d-da42-4d2c-a38b-d9a054434cf8.webp"
     },
     {
         "marca":  "Lattafa",
@@ -1868,16 +1838,6 @@
         "formato":  "Botella Completa",
         "precio":  94500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/7e495e4f-8286-4418-b256-da136795dad9.webp"
-    },
-    {
-        "marca":  "Bharara",
-        "nombre":  "Rome Mast Perfume Melancholia Pour Homme",
-        "notas":  "BHARARA MAST PERFUME ROME  MELANCHOLIA  POUR HOMME",
-        "inspirado":  "Valentino Uomo Born in Roma Purple Melancholia",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  94500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/aca3dc48-afba-4c2d-a643-23dc3c045f42.webp"
     },
     {
         "marca":  "French Avenue",
@@ -2361,16 +2321,6 @@
     },
     {
         "marca":  "Armaf",
-        "nombre":  "Club De Nuit Maleka",
-        "notas":  "lichi, bergamota y pimienta rosa, praliné, sándalo y ambroxan",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  93000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/09fed342-ec4c-474a-9706-df786ef21d93.webp"
-    },
-    {
-        "marca":  "Armaf",
         "nombre":  "Dunescape Extrait De Parfum",
         "notas":  "ARMAF DUNESCAPE EXTRAIT DE PARFUM",
         "inspirado":  "Creación original",
@@ -2518,16 +2468,6 @@
         "formato":  "Botella Completa",
         "precio":  67500,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/77a1691e-7b1e-4d0d-8523-18a704f18713.webp"
-    },
-    {
-        "marca":  "Maison Alhambra",
-        "nombre":  "Maitre De Blue",
-        "notas":  "toronja (pomelo), aldehídos, menta, limón (lima ácida), bergamota y pimienta rosa, jengibre, jazmín, melón y nuez moscada, pachulí, ládano, ámbar, sándalo, madera de oud y incienso",
-        "inspirado":  "Blue de Chanel",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  62000,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/8b271431-60d7-42b0-892e-01938e8ab84e.webp"
     },
     {
         "marca":  "Maison Asrar",
@@ -2798,5 +2738,15 @@
         "formato":  "Botella Completa",
         "precio":  104000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/f7307b03-58ed-40d4-bbed-407cf675f926.webp"
+    },
+    {
+        "marca":  "Rasasi",
+        "nombre":  "Hawas For Him",
+        "notas":  "manzana, bergamota, limón (lima ácida) y canela, notas acuosas, ciruela, cardamomo y flor de azahar del naranjo, ámbar gris, almizcle, pachulí y trozos de madera a la deriva",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  74500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/87402202-187a-4fd3-8184-a6b49382c360.webp"
     }
 ]

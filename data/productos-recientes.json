@@ -1,6 +1,16 @@
 [
     {
         "marca":  "Rasasi",
+        "nombre":  "Hawas For Him",
+        "notas":  "manzana, bergamota, limón (lima ácida) y canela, notas acuosas, ciruela, cardamomo y flor de azahar del naranjo, ámbar gris, almizcle, pachulí y trozos de madera a la deriva",
+        "inspirado":  "Creación original",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  74500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/87402202-187a-4fd3-8184-a6b49382c360.webp"
+    },
+    {
+        "marca":  "Rasasi",
         "nombre":  "Hawas Diva",
         "notas":  "Frutas rojas, ruibarbo y lichi, rosa, Incienso y cedro, vainilla, almizcle y ámbar gris",
         "inspirado":  "Valentino Donna Born In Roma Intense",
@@ -108,15 +118,5 @@
         "formato":  "Botella Completa",
         "precio":  89000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/34309ab3-b864-4dd5-82e4-ddc841cb3712.webp"
-    },
-    {
-        "marca":  "Lattafa",
-        "nombre":  "Mashrabya",
-        "notas":  "Acorde de shisha de manzana y pimienta rosa, tabaco, canela y dátiles, Humo de oud, caramelo, vainilla y pachulí",
-        "inspirado":  "Smoking Hot By Kilian",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  63500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/aac82913-e9cd-40ce-9277-2c04674c086f.webp"
     }
 ]
