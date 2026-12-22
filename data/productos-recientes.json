@@ -60,16 +60,6 @@
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/5b7c2c48-b978-48ed-bb83-88d084b786c7.webp"
     },
     {
-        "marca":  "Armaf",
-        "nombre":  "Club De Nuit Intenso Fuego",
-        "notas":  "Piña chamuscada, Destello de pomelo, grosellas negras, mandarina, Terebinto, bergamota, pimienta rosa y ciruela, Flores solares, lavanda y geranio, cedro, Ambrettolide, almizcle blanco, vainilla, haba tonka, miel y pachulí",
-        "inspirado":  "Creación original",
-        "tamano":  "100ml",
-        "formato":  "Botella Completa",
-        "precio":  160500,
-        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/7c44efc7-f394-4272-ae25-e164056fc84b.webp"
-    },
-    {
         "marca":  "Arabiyat",
         "nombre":  "Prestige Marwa Extrait De Parfum",
         "notas":  "jengibre, bergamota y petit grain, incienso, notas florales y té, ambroxan, almizcle y madera de gaiac",
@@ -118,5 +108,15 @@
         "formato":  "Botella Completa",
         "precio":  89000,
         "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/34309ab3-b864-4dd5-82e4-ddc841cb3712.webp"
+    },
+    {
+        "marca":  "Lattafa",
+        "nombre":  "Mashrabya",
+        "notas":  "Acorde de shisha de manzana y pimienta rosa, tabaco, canela y dátiles, Humo de oud, caramelo, vainilla y pachulí",
+        "inspirado":  "Smoking Hot By Kilian",
+        "tamano":  "100ml",
+        "formato":  "Botella Completa",
+        "precio":  63500,
+        "imagen":  "https://storage.googleapis.com/jarbas-b5be5.appspot.com/products/aac82913-e9cd-40ce-9277-2c04674c086f.webp"
     }
 ]
